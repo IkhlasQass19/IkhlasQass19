@@ -1,93 +1,29 @@
-    <h1 align="center">Hi i m Ikhlas Qassimi👋</h1>
-<h3 align="center">A Software developer</h3>
+# Ikhlas Qassimi
 
+**Application Software Engineer II at Oracle** · Casablanca, Morocco · Open to UK opportunities
 
+I build Python services for agricultural forecasting and crop-health analysis. My work connects data pipelines with AI systems that query databases, retrieve evidence and call tools. I’m particularly interested in deciding which steps need a language model and which are better expressed in code. [LinkedIn](https://www.linkedin.com/in/ikhlasqassimi)
 
+## Engineering at Oracle
 
-<p align="center">
-    <img src="pics/header.png">
-</p>
+I joined Oracle as a research intern in March 2024, became an Application Software Engineer I that September, and was promoted to Engineer II in October 2025.
 
-<p align="center">
-    <a href="www.linkedin.com/in/ikhlasqassimi/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="mailto:ikhlasqassimi1936@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-</p>
+- **Inference cost.** I reduced inference costs by approximately **35%** by moving repetitive steps into deterministic workflows and reserving model calls for decisions that required judgment.
+- **Data ingestion.** In an automated ingestion experiment, I reduced the time to load regional agricultural data from **24 hours to approximately 10 minutes**.
+- **Backend delivery.** I helped take agricultural forecasting capabilities from research through MVP and into production. My contributions included Python and FastAPI services, versioned Oracle SQL and PL/SQL migrations with Liquibase, and deployment support on Oracle Kubernetes Engine. Today I design MCP tools and retrieval integrations, secure APIs with OAuth 2.0 and JWT, and use OpenTelemetry to trace service behaviour.
 
+## Selected personal projects
 
-## 👨🏻‍💻 &nbsp;About Me
+| Project | What you can inspect |
+| --- | --- |
+| **[FutureStack AI](https://github.com/IkhlasQass19/FutureStack-AI)** · Architecture simulation | Change the replica count in a ticketing system, replay the same workload and compare queueing, latency and cost. LangGraph coordinates the design review and SimPy runs the experiment. [Simulation code](https://github.com/IkhlasQass19/FutureStack-AI/blob/main/backend/futurestack/simulation.py) |
+| **[RealityDiff AI](https://github.com/IkhlasQass19/RealityDiff-AI)** · Computer vision | Compare two captures of a scene and trace a reported move, addition or removal back to an object mask. The evaluation scores scene-level detection and object-level localisation separately. [Benchmark](https://github.com/IkhlasQass19/RealityDiff-AI/blob/main/evaluation/results/coco.md) |
+| **[UrbanPulse AI](https://github.com/IkhlasQass19/UrbanPulse-AI)** · Predictive maintenance | Inspect a turbofan’s sensor history, its estimated remaining life and the readings behind its failure-risk score. The evaluation reports missed failures and false alarms on held-out engines. [Evaluation](https://github.com/IkhlasQass19/UrbanPulse-AI/blob/main/reports/fd001-evaluation.md) |
 
-<p>Passionate and ambitious IT developer, I am currently looking for a stimulating internship. My training and in-depth technical skills allow me to take on challenges with ease. I am constantly motivated by innovative projects, creativity and professionalism. I would like to join a dynamic team where I could put my expertise and creativity into practice.</p>
+<a href="https://github.com/IkhlasQass19/FutureStack-AI"><img src="https://raw.githubusercontent.com/IkhlasQass19/FutureStack-AI/main/docs/workbench.png" width="600" alt="FutureStack ticketing simulation showing how a database outage propagates through the service dependency graph"></a>
 
+Other personal projects include **ModelGuardian**, where I explore how to evaluate and roll back a model release, **DriftSense AI**, where I replay sensor data to investigate early warnings, and **BioChem Atlas AI**, where I compare molecular property predictions against measured solubility.
 
+## Education and languages
 
-## 📚 Education
-
-- **Master's Degree in Computer Engineering**
-  - University Mohammed Premier, Oujda, Morocco
-  - 2022 – Present
-
-- **Bachelor's Degree in Computer Science and Mathematics (SMI)**
-  - University Mohammed Premier, Oujda, Morocco
-  - 2021-2022
-
-- **DEUG in Computer Science and Mathematics (SMI)**
-  - University Mohammed Premier, Oujda, Morocco
-  - 2019-2021
-
-## 🌟 Projects
-
-- **Insurance Management Application (March 2023 - June 2023)**
-  - Mission: Create an application for managing medical insurance records.
-  - Tools: React.js, SpringBoot, MySQL, Docker
-
-- **Quran Tafsir Platform (May 2023 - June 2023)**
-  - Mission: Create an application for studying, interpreting, and analyzing the Quran.
-  - Tools: Vue.js, SpringBoot, MySQL, Docker, Solr
-
-- **IT Department Management (November 2022 - January 2023)**
-  - Mission: Develop an application for managing personnel and IT department supplies.
-  - Tools: Vue.js, SpringBoot, MySQL, Docker
-
-- **Sentiment Analysis (January 2023)**
-  - Mission: Create an application using a recurrent neural network for sentiment analysis.
-  - Tools: Python, Flask
-
-- **Faculty Social Network (March 2022 - June 2022)**
-  - Mission: Create a social network for the Faculty of Sciences at Oujda.
-  - Tools: MERN Stack (MongoDB, Express.js, React, Node.js)
-
-## 💻 Technical Skills
-
-- **Languages:** C, Shell, JAVA, PYTHON, PLSQL, SQL
-- **Front-End Technologies:** HTML, CSS, JavaScript, Bootstrap, ReactJS, VueJs
-- **Software/IDE:** Visual Studio Code, Eclipse, Netbeans, IntelliJ
-- **Back-End Technologies:** SpringBoot, PHP
-- **Databases:** MySQL, Oracle, SQL Server, MongoDB (NoSQL)
-- **Mobile Development:** React Native
-- **Operating Systems:** Windows, Linux
-- **Other:** DevOps, Git, Docker
-
-## 🌐 Languages
-
-- Arabic: Native
-- French: Intermediate
-- English: Intermediate
-
-
-🤝 I'm open to new opportunities and collaborations, so please feel free to reach out to me!
-## 📈 Statistics
-
-<br/>
-<p align="center">
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=IkhlasQass19&hide_border=true&theme=dark&show_icons=true" />
-</p>
-
-<p align="center">
-	  <p align="center">
-	<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkhlasQass19&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="ikhlas1936" />
-</p>
-
+I earned a master’s in **Software Engineering** (2022–2024) and a bachelor’s in **Mathematics and Computer Science** (2019–2022) at Université Mohammed Premier. I speak Arabic (native), English (fluent) and French (proficient).
