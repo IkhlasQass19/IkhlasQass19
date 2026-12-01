@@ -2,7 +2,7 @@
 
 **Application Software Engineer II at Oracle** · Casablanca, Morocco · Open to UK opportunities
 
-I build Python services for agricultural forecasting and crop-health analysis. My work connects data pipelines with AI systems that query databases, retrieve evidence and call tools. I’m particularly interested in deciding which steps need a language model and which are better expressed in code. [LinkedIn](https://www.linkedin.com/in/ikhlasqassimi)
+I build Python services for agricultural forecasting and crop-health analysis. My work connects data pipelines with AI systems that query databases, retrieve evidence and call tools. I’m particularly interested in deciding which steps need a language model and which are better expressed in code. [Portfolio](https://ikhlasqass19.github.io/) · [LinkedIn](https://www.linkedin.com/in/ikhlasqassimi)
 
 ## Engineering at Oracle
 
