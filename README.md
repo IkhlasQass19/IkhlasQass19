@@ -1,7 +1,5 @@
 # Ikhlas Qassimi
 
-[2027 portfolio roadmap](ROADMAP.md)
-
 **Application Software Engineer II at Oracle** · Casablanca, Morocco · Open to UK opportunities
 
 I build Python services for agricultural forecasting and crop-health analysis. My work connects data pipelines with AI systems that query databases, retrieve evidence and call tools. I’m particularly interested in deciding which steps need a language model and which are better expressed in code. [Portfolio](https://ikhlasqass19.github.io/) · [LinkedIn](https://www.linkedin.com/in/ikhlasqassimi)
@@ -26,7 +24,7 @@ I joined Oracle as a research intern in March 2024, became an Application Softwa
 
 ## Release engineering
 
-**[ModelGuardian](https://github.com/IkhlasQass19/ModelGuardian)** follows drift detection through candidate evaluation, an operator-approved canary, and rollback. Its seeded reference workload illustrates the release lifecycle. The DriftSense AI roadmap plans a replay export that can supply a richer workload for a future integration. [Incident evidence](https://github.com/IkhlasQass19/ModelGuardian/blob/main/docs/incidents.md) · [DriftSense replay benchmark](https://github.com/IkhlasQass19/DriftSense-AI/blob/main/reports/results.md)
+**[ModelGuardian](https://github.com/IkhlasQass19/ModelGuardian)** follows drift detection through candidate evaluation, an operator-approved canary, and rollback. Its seeded reference workload illustrates the release lifecycle. [Incident evidence](https://github.com/IkhlasQass19/ModelGuardian/blob/main/docs/incidents.md) · [DriftSense replay benchmark](https://github.com/IkhlasQass19/DriftSense-AI/blob/main/reports/results.md)
 
 ## Project demos
 
